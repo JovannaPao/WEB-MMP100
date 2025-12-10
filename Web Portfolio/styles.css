@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+body{
+    background-color: #e6f2fd;
+    color:#e61863;
+    line-height: 1.5;
+    font-family: "Gill Sans", sans-serif;
+    margin:30px;
+    padding:0;
+    word-spacing: 3px;
+    letter-spacing: 0.5px;
+    max-width: 100ch;
+}
+p{
+    font-size:medium;
+    color: #000000;
+    text-align: left;
+}
+ul{
+    color: #000000
+}
+img,video{
+    max-width: 100%;
+    height:auto;
+}
+nav ul{
+    list-style:upper-roman;
+    margin:0;
+}
+a{
+    color: 
+rgb(241, 155, 196);
+}
+a:visited{
+    color: 
+rgb(209, 153, 236);
+}
+div{
+  font-weight: bolder;
+}
+h1{
+    border: solid;
+    background-color: white;
+    text-align: center;
+    position: sticky;
+    top:20px;
+    font-family: "Luckiest Guy", cursive;
+    font-size:xx-large;
+}
+h2{
+    font-family: "Luckiest Guy", cursive;
+    color:rgb(241, 155, 196);
+}
+footer{
+    border: solid;
+    background-color: white;
+    text-align: center;
+}
